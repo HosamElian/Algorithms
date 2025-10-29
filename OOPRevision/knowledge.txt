@@ -1,0 +1,86 @@
+Object-Oriented Programming (OOP) is a way of organizing code into objects 
+—> things that combine data (variables) and behavior (functions) into a single unit.
+-------------------------------------------------------
+A class is a blueprint or template.
+An object is an instance of that class.
+-------------------------------------------------------
+Access Specifiers
+
+They control who can access class members:
+
+public → accessible anywhere.
+
+private → accessible only inside the class.
+
+protected → accessible in the class and subclasses (inherited classes).
+-------------------------------------------------------
+= Constructor
+
+Special function called automatically when you create an object.
+
+Used to initialize data members.
+
+Has the same name as the class, no return type.
+
+= Destructor
+
+Called automatically when the object is destroyed.
+
+Used for cleanup (like releasing memory).
+
+Has the same name as the class with ~.
+You can also define:
+
+Default constructor (no parameters)
+
+Parameterized constructor
+
+Copy constructor
+
+-------------------------------------------------------
+✅ Types of inheritance:
+
+Single (A → B)
+
+Multiple (A,B → C)
+
+Multilevel (A → B → C)
+
+Hierarchical (A → B, C)
+
+Hybrid (mix of above)
+
+Compile-time (static) → function overloading, operator overloading.
+[Function Overloading: Same function name, different parameters.]
+
+Runtime (dynamic) → function overriding via virtual functions.
+[Function Overriding (Virtual Functions): Used in inheritance. 
+The child class redefines a function of the parent.]
+
+-------------------------------------------------------
+abstract class: defining at least one pure virtual function
+virtual void makeSound() = 0;
+The = 0 means:
+
+“Every subclass must implement this function.”
+-------------------------------------------------------
+ “Rule of 3 / 5 / 0” (Important Concept)
+
+If your class manages a resource (like memory or file handles), you must define:
+
+Destructor
+
+Copy constructor
+
+Copy assignment operator
+(That’s Rule of 3)
+
+If you also use move semantics, define:
+
+Move constructor
+
+Move assignment operator
+(That’s Rule of 5)
+-------------------------------------------------------
+A pointer is a variable that holds the memory address of another variable.
+Each variable in C++ resides at a unique memory location, which can be referenced using its address
