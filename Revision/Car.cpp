@@ -12,5 +12,3 @@ void Car::start() const
 {
     cout << brand << " is starting..." << endl;
 }
-//  define the global object (actual creation)
-Car globalCar("Toyota", 2020);
